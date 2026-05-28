@@ -1,0 +1,98 @@
+*{
+    margin: 0;
+    padding: 0;
+    --color1: white;
+    --color2: #f5a306;
+    --color3: black;
+    background-color: var(--color3);
+}
+#logo{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    background-color: var(--color1);
+}
+#menu{
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+#menu nav ul{
+    background-color: var(--color3);
+    display: flex;
+    list-style: none;
+    justify-content: center;
+    align-items: center;
+    padding: 10px 20px;
+    gap: 15px;
+    flex-direction: row;
+}
+#menu nav ul li{
+    padding: 10px 15px;
+    border-radius: 8px;
+    transition: transform 0.2s ease, background-color 0.2s ease;
+    transform-origin: center;
+    cursor: pointer;    
+    background-image: url('imgInicio/387704ad-3dbd-5267-b6bd-5e80b25f3056.jpg');
+
+}
+#menu nav ul li a{
+    background-image: url('imgInicio/387704ad-3dbd-5267-b6bd-5e80b25f3056.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    text-decoration: none;
+    font-size: 16px;
+    padding: 0;
+    transition: transform 0.2s ease, background-color 0.2s ease;
+    cursor: pointer;
+    color: var(--color2);
+}
+#menu nav ul li:hover{
+    transform: scale(1.2);
+    text-decoration: none;
+}
+main{
+    padding: 20px;
+    margin: 40px;
+}
+.galeria1, .galeria2{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 20px;
+}
+.galeria1 div, .galeria2 div{
+    width: 25%;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 15px;
+}
+.galeria1 img, .galeria2 img{
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    transition: transform 0.3s ease, filter 0.3s ease, box-shadow 0.3s ease;
+    box-shadow: 0 4px 8px var(--color2);
+}
+.galeria1 img:hover, .galeria2 img:hover{
+    transform: scale(1.05) translateY(-5px);
+    filter: brightness(1.05);
+    box-shadow: 0 8px 16px var(--color2);
+}
+p{
+    color: var(--color1);
+    font-size: 18px;
+    text-align: center;
+    margin-top: 20px;
+}
+#redes{
+    display: flex;
+    gap: 15px;
+    margin: 20px;
+    align-items: center;
+    justify-content: center;
+}

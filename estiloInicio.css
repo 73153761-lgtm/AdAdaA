@@ -1,0 +1,103 @@
+*{
+    margin: 0;
+    padding: 0;
+    background-color: #000000;
+    --color1: #ffffff;
+    --color2: #f5a306;
+    --color3: #000000;
+}
+#logo{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    background-color: var(--color1);
+}
+#menu{
+    position: sticky;
+    top: 0;
+}
+#menu nav ul{
+    background-color: var(--color3);
+    display: flex;
+    list-style: none;
+    justify-content: center;
+    align-items: center;
+    padding: 10px 20px;
+    gap: 15px;
+    flex-direction: row;
+}
+#menu nav ul li{
+    padding: 10px 15px;
+    border-radius: 8px;
+    transition: transform 0.2s ease, background-color 0.2s ease;
+    transform-origin: center;
+    cursor: pointer;    
+    background-image: url('imgInicio/387704ad-3dbd-5267-b6bd-5e80b25f3056.jpg');
+
+}
+#menu nav ul li a{
+    background-image: url('imgInicio/387704ad-3dbd-5267-b6bd-5e80b25f3056.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    text-decoration: none;
+    font-size: 16px;
+    padding: 0;
+    transition: transform 0.2s ease, background-color 0.2s ease;
+    cursor: pointer;
+    color: var(--color2);
+}
+#menu nav ul li:hover{
+    transform: scale(1.2);
+    text-decoration: none;
+}
+#portada{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+#portada img{
+    width: 100%;
+    height: auto;
+}
+main{
+    padding: 40px 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+}
+main section{
+    width: 900px;
+    background-color: var(--color3);
+    border-radius: 12px;
+    padding: 25px;
+    margin: 12px;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.6);
+    border-left: 6px solid var(--color2);
+    color: var(--color1);
+}
+
+main section h3{
+    font-size: 1.25rem;
+    margin-bottom: 8px;
+    color: var(--color2);
+}
+
+main section p,
+main section ul{
+    color: #e6e6e6;
+    line-height: 1.5;
+}
+
+main section ul{
+    padding-left: 20px;
+    margin-top: 8px;
+}
+#redes{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-bottom: 20px;
+}
